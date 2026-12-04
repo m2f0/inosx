@@ -1,5 +1,10 @@
 # Changelog
 
+## [6.3.0] - 2026-12-04
+
+### Changed
+- Termos de Uso e Contrato de Uso da INOSX em português, inglês e espanhol, com a distribuição do AgentOS para Windows.
+
 ## [6.2.0] - 2026-11-25
 
 ### Changed

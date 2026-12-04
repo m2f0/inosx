@@ -1,142 +1,232 @@
 {
   "0": {
-    "en": "Terms of Service",
-    "es": "Términos de servicio"
+    "pt": "Termos de Uso da INOSX",
+    "en": "INOSX Terms of Use",
+    "es": "Términos de Uso de INOSX"
   },
   "1": {
-    "en": "These Terms of Service (\"Terms\") govern your use of services provided by INOSX, Inc. (\"INOSX,\" \"we,\" \"us,\" or \"our\"), including the invitation-only INOSX AgentOS closed beta (\"AgentOS\").",
-    "es": "Estos Términos de servicio (\"Términos\") regulan el uso de los servicios prestados por INOSX, Inc. (\"INOSX\" o \"nosotros\"), incluida la beta cerrada de INOSX AgentOS, disponible únicamente por invitación (\"AgentOS\")."
+    "pt": "Estes Termos regem o uso dos serviços da INOSX, Inc., inclusive do AgentOS. O Contrato de Uso abaixo estabelece como as condições do serviço escolhido se aplicam à sua conta.",
+    "en": "These Terms govern the use of services provided by INOSX, Inc., including AgentOS. The User Agreement below explains how the conditions of the service you choose apply to your account.",
+    "es": "Estos Términos rigen el uso de los servicios de INOSX, Inc., incluido AgentOS. El Contrato de Uso que figura a continuación explica cómo se aplican a su cuenta las condiciones del servicio que elija."
   },
   "2": {
-    "en": "By creating an account, accepting an invitation, installing AgentOS, or using an INOSX service, you agree to these Terms and our <a href=\"/privacy-policy\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a>. If you use a service for an organization, you represent that you have authority to bind that organization. If you do not agree, do not install or use the service.",
-    "es": "Al crear una cuenta, aceptar una invitación, instalar AgentOS o utilizar un servicio de INOSX, acepta estos Términos y nuestra <a href=\"/privacy-policy.html\" target=\"_blank\" rel=\"noopener\">Política de privacidad</a>. Si utiliza un servicio en nombre de una organización, declara que tiene autoridad para obligarla. Si no está de acuerdo, no instale ni utilice el servicio."
+    "pt": "Antes de aderir, leia estes Termos e as condições do produto escolhido. Se agir em nome de uma organização, você declara ter poderes para representá-la. Consulte a <a href=\"/privacy-policy\">Política de Privacidade</a> para saber como a INOSX trata os dados pessoais.",
+    "en": "Before signing up, read these Terms and the conditions for the product you choose. If you act on behalf of an organization, you represent that you have authority to bind it. Our <a href=\"/privacy-policy\">Privacy Policy</a> explains how INOSX processes personal data.",
+    "es": "Antes de contratar, lea estos Términos y las condiciones del producto elegido. Si actúa en nombre de una organización, declara que tiene facultades para representarla. La <a href=\"/privacy-policy\">Política de Privacidad</a> explica cómo trata INOSX los datos personales."
   },
   "3": {
     "en": "1. ACCOUNTS AND SECURITY",
-    "es": "1. CUENTAS Y SEGURIDAD"
+    "es": "1. CUENTAS Y SEGURIDAD",
+    "pt": "1. Contas e segurança"
   },
   "4": {
     "en": "You must provide accurate account information, keep it current, use a strong password, and protect your sign-in and recovery methods. Accounts and invitations are personal and may not be shared or transferred. Notify <a href=\"mailto:support@inosx.com\">support@inosx.com</a> promptly if you suspect unauthorized access.",
-    "es": "Debe proporcionar información exacta sobre su cuenta, mantenerla actualizada, utilizar una contraseña segura y proteger sus métodos de acceso y recuperación. Las cuentas e invitaciones son personales y no pueden compartirse ni transferirse. Avise de inmediato a <a href=\"mailto:support@inosx.com\">support@inosx.com</a> si sospecha un acceso no autorizado."
+    "es": "Debe proporcionar información exacta sobre su cuenta, mantenerla actualizada, utilizar una contraseña segura y proteger sus métodos de acceso y recuperación. Las cuentas e invitaciones son personales y no pueden compartirse ni transferirse. Avise de inmediato a <a href=\"mailto:support@inosx.com\">support@inosx.com</a> si sospecha un acceso no autorizado.",
+    "pt": "Forneça informações corretas e atualizadas. Use uma senha forte e proteja os meios de acesso e recuperação. Contas e convites são pessoais e intransferíveis. Se suspeitar de acesso indevido, avise <a href=\"mailto:support@inosx.com\">support@inosx.com</a>."
   },
   "5": {
-    "en": "2. AGENTOS CLOSED BETA",
-    "es": "2. BETA CERRADA DE AGENTOS"
+    "pt": "2. Distribuição e acesso ao AgentOS",
+    "en": "2. AgentOS distribution and access",
+    "es": "2. Distribución y acceso a AgentOS"
   },
   "6": {
-    "en": "The AgentOS closed beta is available only to users expressly invited by INOSX. An invitation requires a verified email address, has a stated expiration, may be revoked, and does not create a right to continued access. The beta is provided for evaluation and feedback, may contain defects, and may change or be discontinued.",
-    "es": "La beta cerrada de AgentOS solo está disponible para usuarios expresamente invitados por INOSX. La invitación requiere una dirección de correo verificada, tiene una fecha de vencimiento indicada, puede revocarse y no genera un derecho de acceso continuado. La beta se ofrece para evaluación y comentarios, puede contener defectos y puede modificarse o suspenderse."
+    "pt": "A INOSX distribui o AgentOS e disponibiliza o aplicativo para Windows na área de downloads da conta autorizada. Nas assinaturas pagas, o instalador é liberado após a confirmação do pagamento e a verificação do e-mail vinculado à compra.",
+    "en": "INOSX distributes AgentOS and makes the Windows application available through the authorized account’s downloads area. For paid subscriptions, the installer becomes available after payment is confirmed and the email address associated with the purchase is verified.",
+    "es": "INOSX distribuye AgentOS y ofrece la aplicación para Windows en la sección de descargas de la cuenta autorizada. En las suscripciones de pago, el instalador queda disponible tras la confirmación del pago y la verificación del correo electrónico asociado a la compra."
   },
   "7": {
-    "en": "Your limited license is personal, revocable, non-exclusive, non-transferable, and solely for lawful evaluation and internal business use during the invitation period. The beta is not a public release, resale license, or production service-level commitment.",
-    "es": "Su licencia limitada es personal, revocable, no exclusiva, intransferible y únicamente para evaluación lícita y uso empresarial interno durante el período de invitación. La beta no es una versión pública, una licencia de reventa ni un compromiso de nivel de servicio de producción."
+    "pt": "O titular pode instalar o aplicativo e usar os recursos incluídos em sua modalidade durante o período de acesso. A licença de uso é não exclusiva e intransferível e não inclui a revenda ou redistribuição do instalador, salvo autorização da INOSX ou direito assegurado por lei.",
+    "en": "The account holder may install the application and use the features included in their plan during the access period. The license is non-exclusive and non-transferable. Resale or redistribution of the installer requires INOSX’s permission unless allowed by law.",
+    "es": "El titular puede instalar la aplicación y utilizar las funciones incluidas en su modalidad durante el período de acceso. La licencia es no exclusiva e intransferible. La reventa o redistribución del instalador requiere autorización de INOSX, salvo que la ley la permita."
   },
   "8": {
-    "en": "3. LOCAL CONTENT AND AI PROCESSING",
-    "es": "3. CONTENIDO LOCAL Y PROCESAMIENTO CON IA"
+    "pt": "3. Conteúdo e processamento por IA",
+    "en": "3. Content and AI processing",
+    "es": "3. Contenido y tratamiento mediante IA"
   },
   "9": {
-    "en": "AgentOS is designed so that conversation history, memory, and files remain in the user's local encrypted workspace. INOSX does not receive those local archives through the Agent and Policy Catalog.",
-    "es": "AgentOS está diseñado para que el historial de conversaciones, la memoria y los archivos permanezcan en el espacio de trabajo local cifrado del usuario. INOSX no recibe esos archivos locales a través del Catálogo de Agentes y Políticas."
+    "pt": "A forma de armazenamento depende da funcionalidade utilizada. Consulte o aviso de privacidade aplicável para informações sobre os dados tratados e os provedores envolvidos.",
+    "en": "How content is stored depends on the feature used. See the applicable privacy notice for information about the data processed and the providers involved.",
+    "es": "La forma de almacenamiento depende de la función utilizada. Consulte el aviso de privacidad aplicable para conocer los datos tratados y los proveedores que intervienen."
   },
   "10": {
-    "en": "When you ask an agent to respond, the prompt and the context you choose to include are transmitted to the configured AI provider so the request can be processed. For this closed beta, that path uses OpenRouter and a selected free model. Those providers process submitted content under their own terms and privacy practices. Do not submit secrets, regulated data, third-party personal data, or confidential material unless you are authorized to do so and accept that processing.",
-    "es": "Cuando solicita una respuesta a un agente, la instrucción y el contexto que decide incluir se transmiten al proveedor de IA configurado para procesar la solicitud. En esta beta cerrada, ese flujo utiliza OpenRouter y un modelo gratuito seleccionado. Esos proveedores procesan el contenido enviado conforme a sus propios términos y prácticas de privacidad. No envíe secretos, datos regulados, datos personales de terceros ni material confidencial a menos que esté autorizado y acepte dicho procesamiento."
+    "pt": "Quando você solicita uma resposta de IA, a instrução e o contexto incluído na solicitação são encaminhados para processamento pelo provedor configurado. Envie dados pessoais de terceiros, material confidencial ou dados sujeitos a regras específicas somente se tiver autorização para esse tratamento.",
+    "en": "When you request an AI response, your instructions and the context included in your request are sent to the configured provider for processing. Submit third-party personal data, confidential material or regulated data only if you are authorized to have it processed in this way.",
+    "es": "Cuando solicita una respuesta de IA, sus instrucciones y el contexto incluido en la solicitud se envían al proveedor configurado para su tratamiento. Envíe datos personales de terceros, material confidencial o datos sujetos a normas específicas solo si cuenta con autorización para ese tratamiento."
   },
   "11": {
     "en": "4. AGENTS, POLICIES, AND EXTERNAL ACTIONS",
-    "es": "4. AGENTES, POLÍTICAS Y ACCIONES EXTERNAS"
+    "es": "4. AGENTES, POLÍTICAS Y ACCIONES EXTERNAS",
+    "pt": "4. Agentes, políticas e ações externas"
   },
   "12": {
-    "en": "INOSX may update signed agent and policy definitions through the Agent and Policy Catalog. The catalog distributes configuration and policy bundles; it is not intended to store your conversations, memory, or files. A newly started run may use a newer valid bundle.",
-    "es": "INOSX puede actualizar las definiciones firmadas de agentes y políticas mediante el Catálogo de Agentes y Políticas. El catálogo distribuye paquetes de configuración y políticas; no está destinado a almacenar conversaciones, memoria ni archivos. Una ejecución recién iniciada puede utilizar un paquete válido más reciente."
+    "pt": "As funções de cada agente dependem da modalidade e das integrações que você habilitar. Revise as permissões concedidas ao conectar um serviço externo.",
+    "en": "Each agent’s features depend on your plan and the integrations you enable. Review the permissions you grant when connecting an external service.",
+    "es": "Las funciones de cada agente dependen de su modalidad y de las integraciones que habilite. Revise los permisos que concede al conectar un servicio externo."
   },
   "13": {
     "en": "AI output may be incomplete, inaccurate, or unsuitable. You are responsible for reviewing it before relying on it. AgentOS does not replace professional legal, medical, financial, safety, or other regulated advice. Actions affecting external systems, people, money, publication, or commitments require the human approval presented by the product. You remain responsible for approved actions.",
-    "es": "Los resultados de la IA pueden ser incompletos, inexactos o inadecuados. Usted es responsable de revisarlos antes de utilizarlos. AgentOS no sustituye el asesoramiento profesional jurídico, médico, financiero, de seguridad ni de otras actividades reguladas. Las acciones que afecten a sistemas externos, personas, dinero, publicaciones o compromisos requieren la aprobación humana presentada por el producto. Usted sigue siendo responsable de las acciones aprobadas."
+    "es": "Los resultados de la IA pueden ser incompletos, inexactos o inadecuados. Usted es responsable de revisarlos antes de utilizarlos. AgentOS no sustituye el asesoramiento profesional jurídico, médico, financiero, de seguridad ni de otras actividades reguladas. Las acciones que afecten a sistemas externos, personas, dinero, publicaciones o compromisos requieren la aprobación humana presentada por el producto. Usted sigue siendo responsable de las acciones aprobadas.",
+    "pt": "Os resultados de IA podem estar incompletos, incorretos ou ser inadequados. Revise-os antes de utilizá-los. O AgentOS não substitui orientação jurídica, médica, financeira, de segurança ou de outra profissão regulamentada. Ações que afetem sistemas externos, pessoas, valores, publicações ou compromissos exigem a aprovação humana apresentada pelo produto. Você responde pelas ações que autorizar, nos termos da lei."
   },
   "14": {
-    "en": "5. UNSIGNED WINDOWS INSTALLER",
-    "es": "5. INSTALADOR DE WINDOWS SIN FIRMA"
+    "pt": "5. Download e instalação no Windows",
+    "en": "5. Downloading and installing on Windows",
+    "es": "5. Descarga e instalación en Windows"
   },
   "15": {
-    "en": "The closed-beta installer is distributed without Microsoft Authenticode, a commercial code-signing certificate, or a timestamp. Windows may display \"Unknown publisher\" or a Microsoft Defender SmartScreen warning. This does not establish publisher identity.",
-    "es": "El instalador de la beta cerrada se distribuye sin Microsoft Authenticode, certificado comercial de firma de código ni sello de tiempo. Windows puede mostrar \"Editor desconocido\" o una advertencia de Microsoft Defender SmartScreen. Esto no acredita la identidad del editor."
+    "pt": "Obtenha o instalador na <a href=\"https://auth.inosx.com/account/downloads\">área de downloads da sua conta INOSX</a>. Siga as instruções de verificação que acompanham a versão distribuída e mantenha as proteções do Windows ativas.",
+    "en": "Get the installer from the <a href=\"https://auth.inosx.com/account/downloads\">downloads area of your INOSX account</a>. Follow the verification instructions provided for that release and keep Windows security protections enabled.",
+    "es": "Obtenga el instalador en la <a href=\"https://auth.inosx.com/account/downloads\">sección de descargas de su cuenta INOSX</a>. Siga las instrucciones de verificación de la versión distribuida y mantenga activas las protecciones de Windows."
   },
   "16": {
-    "en": "Install only the package delivered privately by INOSX and compare its SHA-256 value with the value supplied through a separate channel. The internal manifest signature verifies package integrity for AgentOS but is not an Authenticode signature and must not be represented as Windows publisher trust. Do not disable or bypass Windows security protections to install AgentOS. If the package or hash is unexpected, stop and contact INOSX.",
-    "es": "Instale únicamente el paquete entregado de forma privada por INOSX y compare su valor SHA-256 con el proporcionado por un canal independiente. La firma del manifiesto interno verifica la integridad del paquete para AgentOS, pero no es una firma Authenticode y no debe presentarse como una garantía de confianza de Windows en el editor. No desactive ni eluda las protecciones de seguridad de Windows para instalar AgentOS. Si el paquete o su hash no coinciden con lo esperado, deténgase y contacte con INOSX."
+    "pt": "Se o arquivo recebido ou os dados de verificação divergirem dos apresentados pela INOSX, interrompa a instalação e entre em contato com support@inosx.com. Após instalar, entre no AgentOS com a conta vinculada ao seu acesso.",
+    "en": "If the file or its verification details differ from those provided by INOSX, stop the installation and contact support@inosx.com. After installation, sign in to AgentOS with the account associated with your access.",
+    "es": "Si el archivo o sus datos de verificación difieren de los facilitados por INOSX, interrumpa la instalación y escriba a support@inosx.com. Tras instalar la aplicación, inicie sesión en AgentOS con la cuenta asociada a su acceso."
   },
   "17": {
     "en": "6. ACCEPTABLE USE",
-    "es": "6. USO ACEPTABLE"
+    "es": "6. USO ACEPTABLE",
+    "pt": "6. Uso permitido"
   },
   "18": {
     "en": "You may not use INOSX services to violate law or third-party rights; introduce malware; evade access controls or safety measures; probe accounts or systems without authorization; impersonate another person; or use output to make unlawful, deceptive, discriminatory, or harmful decisions. You may not reverse engineer or redistribute AgentOS except where applicable law expressly permits it.",
-    "es": "No puede utilizar los servicios de INOSX para infringir la ley o derechos de terceros; introducir malware; eludir controles de acceso o medidas de seguridad; explorar cuentas o sistemas sin autorización; suplantar a otra persona; ni utilizar resultados para tomar decisiones ilícitas, engañosas, discriminatorias o perjudiciales. No puede realizar ingeniería inversa ni redistribuir AgentOS, salvo cuando la legislación aplicable lo permita expresamente."
+    "es": "No puede utilizar los servicios de INOSX para infringir la ley o derechos de terceros; introducir malware; eludir controles de acceso o medidas de seguridad; explorar cuentas o sistemas sin autorización; suplantar a otra persona; ni utilizar resultados para tomar decisiones ilícitas, engañosas, discriminatorias o perjudiciales. No puede realizar ingeniería inversa ni redistribuir AgentOS, salvo cuando la legislación aplicable lo permita expresamente.",
+    "pt": "Use os serviços de forma lícita e respeite direitos de terceiros. São proibidos a introdução de malware, a evasão de controles de acesso ou segurança, testes de contas ou sistemas sem autorização, a falsidade de identidade e o uso de resultados para decisões ilícitas, fraudulentas, discriminatórias ou lesivas. Engenharia reversa e redistribuição do AgentOS só são permitidas quando autorizadas pela legislação aplicável."
   },
   "19": {
     "en": "7. OWNERSHIP AND FEEDBACK",
-    "es": "7. PROPIEDAD Y COMENTARIOS"
+    "es": "7. PROPIEDAD Y COMENTARIOS",
+    "pt": "7. Propriedade e sugestões"
   },
   "20": {
     "en": "INOSX and its licensors retain all rights in AgentOS, the website, agent and policy bundles, branding, software, and documentation. These Terms grant only the limited right to use the service described above. You retain rights in content you lawfully provide. If you voluntarily provide feedback, you permit INOSX to use it without restriction or compensation, without identifying you publicly unless you separately agree.",
-    "es": "INOSX y sus licenciantes conservan todos los derechos sobre AgentOS, el sitio web, los paquetes de agentes y políticas, las marcas, el software y la documentación. Estos Términos solo conceden el derecho limitado de uso del servicio descrito anteriormente. Usted conserva los derechos sobre el contenido que proporcione lícitamente. Si aporta comentarios voluntariamente, permite que INOSX los utilice sin restricciones ni compensación, sin identificarlo públicamente salvo que lo autorice por separado."
+    "es": "INOSX y sus licenciantes conservan todos los derechos sobre AgentOS, el sitio web, los paquetes de agentes y políticas, las marcas, el software y la documentación. Estos Términos solo conceden el derecho limitado de uso del servicio descrito anteriormente. Usted conserva los derechos sobre el contenido que proporcione lícitamente. Si aporta comentarios voluntariamente, permite que INOSX los utilice sin restricciones ni compensación, sin identificarlo públicamente salvo que lo autorice por separado.",
+    "pt": "A INOSX e seus licenciantes mantêm os direitos sobre o AgentOS, o site, os agentes, as políticas, a marca, o software e a documentação. Estes Termos concedem o direito limitado de usar o serviço. Você conserva seus direitos sobre o conteúdo fornecido licitamente. A INOSX pode usar sugestões voluntárias sem restrição ou remuneração. Sua identificação pública depende de autorização separada."
   },
   "21": {
     "en": "8. SUSPENSION AND TERMINATION",
-    "es": "8. SUSPENSIÓN Y TERMINACIÓN"
+    "es": "8. SUSPENSIÓN Y TERMINACIÓN",
+    "pt": "8. Suspensão e encerramento"
   },
   "22": {
-    "en": "You may stop using AgentOS at any time. INOSX may suspend or revoke an invitation or account to protect users or systems, address suspected misuse, comply with law, or end the beta. When access ends, you must stop using and uninstall the beta. Local data remains your responsibility; uninstalling the application may not remove a separately preserved local archive.",
-    "es": "Puede dejar de utilizar AgentOS en cualquier momento. INOSX puede suspender o revocar una invitación o cuenta para proteger a usuarios o sistemas, abordar sospechas de uso indebido, cumplir la ley o finalizar la beta. Al terminar el acceso, debe dejar de utilizar y desinstalar la beta. Los datos locales siguen siendo su responsabilidad; desinstalar la aplicación puede no eliminar un archivo local conservado por separado."
+    "pt": "Você pode deixar de usar o AgentOS a qualquer momento. A INOSX pode restringir o acesso para proteger pessoas ou sistemas, tratar indícios de uso indevido ou cumprir a lei. Ao término do acesso, consulte as condições da sua modalidade sobre cancelamento e os efeitos para sua conta. A desinstalação pode preservar arquivos armazenados no dispositivo.",
+    "en": "You may stop using AgentOS at any time. INOSX may restrict access to protect people or systems, address suspected misuse or comply with the law. When access ends, consult your plan conditions for cancellation and its effects on your account. Uninstalling the application may leave files on your device.",
+    "es": "Puede dejar de utilizar AgentOS en cualquier momento. INOSX puede restringir el acceso para proteger a personas o sistemas, atender indicios de uso indebido o cumplir la ley. Al finalizar el acceso, consulte las condiciones de su modalidad sobre la cancelación y sus efectos en la cuenta. Al desinstalar la aplicación pueden conservarse archivos en el dispositivo."
   },
   "23": {
     "en": "9. DISCLAIMERS",
-    "es": "9. EXENCIÓN DE GARANTÍAS"
+    "es": "9. EXENCIÓN DE GARANTÍAS",
+    "pt": "9. Garantias"
   },
   "24": {
-    "en": "To the maximum extent permitted by law, the closed beta and other services are provided \"as is\" and \"as available,\" without warranties of uninterrupted operation, accuracy, fitness for a particular purpose, merchantability, non-infringement, or compatibility. Nothing in these Terms excludes rights or warranties that cannot lawfully be excluded.",
-    "es": "En la máxima medida permitida por la ley, la beta cerrada y los demás servicios se ofrecen \"tal cual\" y \"según disponibilidad\", sin garantías de funcionamiento ininterrumpido, exactitud, idoneidad para un fin determinado, comerciabilidad, ausencia de infracción ni compatibilidad. Nada en estos Términos excluye derechos o garantías que no puedan excluirse legalmente."
+    "en": "To the maximum extent permitted by law, the services are provided \"as is\" and \"as available,\" without warranties of uninterrupted operation, accuracy, fitness for a particular purpose, merchantability, non-infringement, or compatibility. Nothing in these Terms excludes rights or warranties that cannot lawfully be excluded.",
+    "es": "En la máxima medida permitida por la ley, los servicios se ofrecen \"tal cual\" y \"según disponibilidad\", sin garantías de funcionamiento ininterrumpido, exactitud, idoneidad para un fin determinado, comerciabilidad, ausencia de infracción ni compatibilidad. Nada en estos Términos excluye derechos o garantías que no puedan excluirse legalmente.",
+    "pt": "Na medida permitida por lei, os serviços são fornecidos no estado em que se encontram e conforme sua disponibilidade, sem garantia de operação contínua, exatidão, adequação a um fim específico, comercialização, ausência de infração ou compatibilidade. Permanecem válidos os direitos e as garantias que a lei torna obrigatórios."
   },
   "25": {
     "en": "10. LIMITATION OF LIABILITY",
-    "es": "10. LIMITACIÓN DE RESPONSABILIDAD"
+    "es": "10. LIMITACIÓN DE RESPONSABILIDAD",
+    "pt": "10. Limitação de responsabilidade"
   },
   "26": {
-    "en": "To the maximum extent permitted by law, INOSX will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of profits, revenue, business, goodwill, or data arising from the beta or services. INOSX's aggregate liability arising from the free closed beta will not exceed US$100. These limits do not apply where liability cannot lawfully be limited.",
-    "es": "En la máxima medida permitida por la ley, INOSX no será responsable de daños indirectos, incidentales, especiales, consecuentes, ejemplares o punitivos, ni de pérdidas de beneficios, ingresos, negocio, reputación comercial o datos derivadas de la beta o los servicios. La responsabilidad total de INOSX derivada de la beta cerrada gratuita no superará los US$100. Estos límites no se aplican cuando la responsabilidad no pueda limitarse legalmente."
+    "en": "To the maximum extent permitted by law, INOSX will not be liable for indirect, incidental, special, consequential, exemplary, or punitive damages, or for loss of profits, revenue, business, goodwill, or data arising from the services. These limits do not apply where liability cannot lawfully be limited.",
+    "es": "En la máxima medida permitida por la ley, INOSX no será responsable de daños indirectos, incidentales, especiales, consecuentes, ejemplares o punitivos, ni de pérdidas de beneficios, ingresos, negocio, reputación comercial o datos derivadas de los servicios. Estos límites no se aplican cuando la responsabilidad no pueda limitarse legalmente.",
+    "pt": "Na medida permitida por lei, a INOSX não responde por danos indiretos, incidentais, especiais, consequenciais, exemplares ou punitivos, ou por perda de lucros, receitas, negócios, reputação comercial ou dados decorrente dos serviços. Aplicam-se as regras legais que impedem a limitação de responsabilidade."
   },
   "27": {
     "en": "11. PRIVACY",
-    "es": "11. PRIVACIDAD"
+    "es": "11. PRIVACIDAD",
+    "pt": "11. Privacidade"
   },
   "28": {
-    "en": "Our <a href=\"/privacy-policy\" target=\"_blank\" rel=\"noopener\">Privacy Policy</a> explains what information INOSX processes, what stays local, the providers involved in the closed beta, and how to exercise privacy rights.",
-    "es": "Nuestra <a href=\"/privacy-policy.html\" target=\"_blank\" rel=\"noopener\">Política de privacidad</a> explica qué información procesa INOSX, qué permanece local, qué proveedores intervienen en la beta cerrada y cómo ejercer los derechos de privacidad."
+    "pt": "A <a href=\"/privacy-policy\">Política de Privacidade</a> explica o tratamento de dados pessoais e como exercer seus direitos.",
+    "en": "Our <a href=\"/privacy-policy\">Privacy Policy</a> explains how personal data is processed and how to exercise your rights.",
+    "es": "La <a href=\"/privacy-policy\">Política de Privacidad</a> explica el tratamiento de los datos personales y cómo ejercer sus derechos."
   },
   "29": {
     "en": "12. GOVERNING LAW AND DISPUTES",
-    "es": "12. LEGISLACIÓN APLICABLE Y CONTROVERSIAS"
+    "es": "12. LEGISLACIÓN APLICABLE Y CONTROVERSIAS",
+    "pt": "12. Lei aplicável e solução de conflitos"
   },
   "30": {
-    "en": "Applicable law and jurisdiction are determined by the legal rules applicable to the dispute, without limiting mandatory consumer rights.",
-    "es": "La ley aplicable y la jurisdicción se determinan conforme a las normas legales aplicables a la controversia, sin limitar los derechos imperativos de los consumidores."
+    "pt": "A lei aplicável e o foro competente são determinados pelas regras que regem a relação e a controvérsia. Ficam preservados os direitos obrigatórios do consumidor, inclusive o acesso às autoridades e aos tribunais competentes e o foro de seu domicílio quando assegurado por lei.",
+    "en": "Applicable law and the competent courts are determined by the rules governing the relationship and the dispute. Consumers retain their mandatory rights, including access to competent authorities and courts and the right to bring proceedings where they live when provided by law.",
+    "es": "La ley aplicable y los tribunales competentes se determinan conforme a las normas que rigen la relación y la controversia. Se preservan los derechos imperativos de las personas consumidoras, incluido el acceso a las autoridades y tribunales competentes y al fuero de su domicilio cuando la ley lo reconozca."
   },
   "31": {
     "en": "13. CHANGES AND CONTACT",
-    "es": "13. CAMBIOS Y CONTACTO"
+    "es": "13. CAMBIOS Y CONTACTO",
+    "pt": "13. Alterações e contato"
   },
   "32": {
-    "en": "We may update these Terms as AgentOS and our services evolve. We will post the updated date and, when required, provide additional notice. Continued use after an update takes effect constitutes acceptance of the revised Terms.",
-    "es": "Podemos actualizar estos Términos a medida que AgentOS y nuestros servicios evolucionen. Publicaremos la fecha actualizada y, cuando sea necesario, proporcionaremos un aviso adicional. Continuar utilizando el servicio después de la entrada en vigor de una actualización constituye la aceptación de los Términos revisados."
+    "pt": "A INOSX identificará a versão revisada e comunicará as alterações relevantes antes de sua aplicação quando exigido. Quando a lei ou o contrato exigir nova aceitação, a INOSX solicitará o aceite expresso.",
+    "en": "INOSX will identify the revised version and give advance notice of material changes when required. Where the law or the agreement requires fresh acceptance, INOSX will request express acceptance.",
+    "es": "INOSX identificará la versión revisada y comunicará con antelación los cambios relevantes cuando corresponda. Cuando la ley o el contrato exijan una nueva aceptación, INOSX solicitará la aceptación expresa."
   },
   "33": {
     "en": "Questions about these Terms may be sent to <a href=\"mailto:support@inosx.com\">support@inosx.com</a>.",
-    "es": "Puede enviar preguntas sobre estos Términos a <a href=\"mailto:support@inosx.com\">support@inosx.com</a>."
+    "es": "Puede enviar preguntas sobre estos Términos a <a href=\"mailto:support@inosx.com\">support@inosx.com</a>.",
+    "pt": "Dúvidas sobre estes Termos podem ser enviadas para <a href=\"mailto:support@inosx.com\">support@inosx.com</a>."
   },
   "34": {
-    "en": "Last updated: October 12, 2026.",
-    "es": "Última actualización: 12 de octubre de 2026."
+    "pt": "Versão de 3 de dezembro de 2026.",
+    "en": "Version dated December 3, 2026.",
+    "es": "Versión del 3 de diciembre de 2026."
+  },
+  "35": {
+    "pt": "Contrato de Uso da INOSX",
+    "en": "INOSX User Agreement",
+    "es": "Contrato de Uso de INOSX"
+  },
+  "36": {
+    "pt": "Partes, objeto e acesso",
+    "en": "Parties, purpose and access",
+    "es": "Partes, objeto y acceso"
+  },
+  "37": {
+    "pt": "Este contrato é celebrado entre a INOSX, Inc. e a pessoa ou organização que adere ao serviço. A INOSX concede acesso às funcionalidades incluídas na modalidade escolhida, pelo prazo e nas condições da contratação ou do convite. A pessoa que administra a conta deve proteger as credenciais e usar o serviço conforme os Termos de Uso.",
+    "en": "This agreement is between INOSX, Inc. and the person or organization signing up for the service. INOSX grants access to the features included in the selected plan for the period and on the conditions agreed at signup or stated in the invitation. The account holder must protect account credentials and use the service in accordance with the Terms of Use.",
+    "es": "Este contrato se celebra entre INOSX, Inc. y la persona u organización que contrata el servicio. INOSX concede acceso a las funciones de la modalidad elegida por el plazo y en las condiciones de la contratación o de la invitación. El titular de la cuenta debe proteger sus credenciales y utilizar el servicio conforme a los Términos de Uso."
+  },
+  "38": {
+    "pt": "Condições específicas de cada produto",
+    "en": "Product-specific conditions",
+    "es": "Condiciones específicas de cada producto"
+  },
+  "39": {
+    "pt": "As condições do produto e da modalidade complementam estes Termos. Prevalecem, para o assunto que regulam, as condições específicas acordadas e a oferta vinculante, sempre respeitados os direitos obrigatórios. Consulte os <a href=\"https://agentos.inosx.com/legal?lang=pt\">documentos de uso do AgentOS</a>.",
+    "en": "The product and plan conditions supplement these Terms. The specific conditions agreed and any binding offer govern the matters they address, subject to mandatory rights. See the <a href=\"https://agentos.inosx.com/legal?lang=en\">AgentOS legal documents</a>.",
+    "es": "Las condiciones del producto y de la modalidad complementan estos Términos. En las materias que regulan prevalecen las condiciones específicas acordadas y la oferta vinculante, respetando los derechos imperativos. Consulte los <a href=\"https://agentos.inosx.com/legal?lang=es\">documentos de uso de AgentOS</a>."
+  },
+  "40": {
+    "pt": "Cotas gratuitas de disponibilidade dinâmica",
+    "en": "Free allowances with dynamic availability",
+    "es": "Cuotas gratuitas de disponibilidad dinámica"
+  },
+  "41": {
+    "pt": "Esta cláusula se aplica apenas às modalidades identificadas como de disponibilidade dinâmica nas respectivas condições de uso. A quantidade de uso gratuito disponível pode variar. Não há limite fixo diário, semanal ou mensal, nem horário fixo de renovação. O uso dos recursos abrangidos pode ficar temporariamente indisponível. A cota se renova e o acesso a esses recursos é restabelecido automaticamente, sem obrigação de comprar créditos. Franquias expressamente fixadas em uma assinatura, cortesia ou convite seguem suas condições próprias.",
+    "en": "This clause applies only to plans identified in their terms of use as having dynamic availability. The amount of free use available may vary. There is no fixed daily, weekly or monthly limit and no fixed renewal time. The covered features may be temporarily unavailable. The allowance renews and access to those features resumes automatically, with no requirement to buy credits. Allowances expressly fixed by a subscription, courtesy grant or invitation remain subject to their own conditions.",
+    "es": "Esta cláusula se aplica únicamente a las modalidades identificadas en sus condiciones de uso como de disponibilidad dinámica. La cantidad de uso gratuito disponible puede variar. No hay límite fijo diario, semanal ni mensual, ni un horario fijo de renovación. Las funciones cubiertas pueden quedar temporalmente indisponibles. La cuota se renueva y el acceso a esas funciones se restablece automáticamente, sin obligación de comprar créditos. Las cuotas fijadas expresamente en una suscripción, cortesía o invitación se rigen por sus propias condiciones."
+  },
+  "42": {
+    "pt": "14. Condições de uso por modalidade",
+    "en": "14. Conditions by plan",
+    "es": "14. Condiciones de uso por modalidad"
+  },
+  "43": {
+    "pt": "Para as modalidades gratuitas com disponibilidade dinâmica, aplica-se a <a href=\"#dynamic-allowance\">cláusula de cotas do Contrato de Uso</a>, que integra estes Termos.",
+    "en": "For free plans with dynamic availability, the <a href=\"#dynamic-allowance\">allowance clause in the User Agreement</a> forms part of these Terms.",
+    "es": "En las modalidades gratuitas con disponibilidad dinámica, la <a href=\"#dynamic-allowance\">cláusula sobre cuotas del Contrato de Uso</a> forma parte de estos Términos."
+  },
+  "44": {
+    "pt": "Encerramento, direitos e contato",
+    "en": "Ending use, rights and contact",
+    "es": "Finalización, derechos y contacto"
+  },
+  "45": {
+    "pt": "Para deixar de usar um serviço, cancelar uma assinatura ou contestar um valor, utilize o canal indicado nas condições do produto ou escreva para support@inosx.com. Em uma assinatura, a desinstalação do aplicativo, por si só, não formaliza o pedido de cancelamento. Os efeitos do cancelamento seguem as condições contratadas e a legislação aplicável, inclusive quanto a arrependimento, reembolso e garantias obrigatórias.",
+    "en": "To stop using a service, cancel a subscription or dispute a charge, use the channel specified in the product terms or write to support@inosx.com. Uninstalling an application alone does not submit a subscription cancellation request. The agreed terms and applicable law govern cancellation, including statutory withdrawal, refund and warranty rights.",
+    "es": "Para dejar de usar un servicio, cancelar una suscripción o impugnar un cargo, utilice el canal indicado en las condiciones del producto o escriba a support@inosx.com. La mera desinstalación de una aplicación no constituye una solicitud de cancelación de la suscripción. Los efectos de la cancelación se rigen por lo acordado y por la legislación aplicable, incluidos los derechos de desistimiento, reembolso y garantías legales."
   }
 }
