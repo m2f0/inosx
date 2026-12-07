@@ -1,8 +1,7 @@
 (async () => {
  const requested=new URL(location.href).searchParams.get('lang') || localStorage.getItem('inosx_lang');
- const terms=document.body.dataset.legalPage==='terms';
- const lang=requested==='pt' && terms ? 'pt' : requested==='es' ? 'es' : 'en';
- const response=await fetch('/i18n/'+document.body.dataset.legalPage+'-legal.json?v='+(terms?'20261203':'5.1.1'));
+ const lang=requested==='pt' ? 'pt' : requested==='es' ? 'es' : 'en';
+ const response=await fetch('/i18n/'+document.body.dataset.legalPage+'-legal.json?v=20261207');
  if(!response.ok)throw new Error('Legal translation unavailable');
  const entries=await response.json();
  document.querySelectorAll('[data-legal]').forEach(el=>{el.innerHTML=entries[el.dataset.legal][lang]});

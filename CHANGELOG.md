@@ -1,5 +1,10 @@
 # Changelog
 
+## [6.4.0] - 2026-12-07
+
+### Changed
+- Política de Privacidade disponível também em português. A política e os Termos de Uso descrevem o envio de conversas do AgentOS à OpenRouter, a retenção pelos provedores e a possibilidade de treinamento de modelos.
+
 ## [6.3.0] - 2026-12-04
 
 ### Changed

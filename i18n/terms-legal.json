@@ -140,9 +140,9 @@
     "pt": "11. Privacidade"
   },
   "28": {
-    "pt": "A <a href=\"/privacy-policy\">Política de Privacidade</a> explica o tratamento de dados pessoais e como exercer seus direitos.",
-    "en": "Our <a href=\"/privacy-policy\">Privacy Policy</a> explains how personal data is processed and how to exercise your rights.",
-    "es": "La <a href=\"/privacy-policy\">Política de Privacidad</a> explica el tratamiento de los datos personales y cómo ejercer sus derechos."
+    "pt": "Nas conversas processadas por openrouter/free, a OpenRouter encaminha a mensagem e o contexto necessário a um provedor de modelo que pode variar a cada solicitação. Conforme a política do provedor e as configurações de privacidade aplicáveis, ele pode guardar mensagens e respostas e utilizá-las para treinar modelos. A INOSX não garante retenção zero nessa rota. Se sua organização exige retenção zero ou proíbe o uso de dados para treinamento, utilize nessa rota apenas dados fictícios ou efetivamente anonimizados. <a href=\"/privacy-policy?lang=pt#agentos-ai\">Leia sobre o tratamento das conversas na Política de Privacidade.</a>",
+    "en": "For conversations processed through openrouter/free, OpenRouter sends the message and the context needed to answer it to a model provider that may change with each request. Depending on its policy and the applicable privacy settings, that provider may retain messages and responses and use them to train models. INOSX does not guarantee zero retention on this route. If your organization requires zero retention or prohibits use of data for training, use only synthetic or effectively anonymized data on this route. <a href=\"/privacy-policy?lang=en#agentos-ai\">Read how conversations are processed in the Privacy Policy.</a>",
+    "es": "En las conversaciones procesadas mediante openrouter/free, OpenRouter envía el mensaje y el contexto necesario a un proveedor de modelos que puede variar en cada solicitud. Según su política y la configuración de privacidad aplicable, ese proveedor puede conservar los mensajes y las respuestas y utilizarlos para entrenar modelos. INOSX no garantiza la retención cero en esta ruta. Si su organización exige retención cero o prohíbe el uso de datos para entrenamiento, utilice en esta ruta únicamente datos ficticios o efectivamente anonimizados. <a href=\"/privacy-policy?lang=es#agentos-ai\">Consulte cómo se tratan las conversaciones en la Política de Privacidad.</a>"
   },
   "29": {
     "en": "12. GOVERNING LAW AND DISPUTES",
@@ -170,9 +170,9 @@
     "pt": "Dúvidas sobre estes Termos podem ser enviadas para <a href=\"mailto:support@inosx.com\">support@inosx.com</a>."
   },
   "34": {
-    "pt": "Versão de 3 de dezembro de 2026.",
-    "en": "Version dated December 3, 2026.",
-    "es": "Versión del 3 de diciembre de 2026."
+    "pt": "Versão de 7 de dezembro de 2026.",
+    "en": "Version dated December 7, 2026.",
+    "es": "Versión del 7 de diciembre de 2026."
   },
   "35": {
     "pt": "Contrato de Uso da INOSX",

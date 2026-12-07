@@ -1,174 +1,242 @@
 {
   "0": {
     "en": "Privacy Policy",
-    "es": "Política de privacidad"
+    "es": "Política de privacidad",
+    "pt": "Política de Privacidade"
   },
   "1": {
     "en": "\n        This Privacy Policy explains how INOSX, Inc. processes limited personal data when providing INOSX AgentOS, AI automation, custom software services, and approved LinkedIn publishing workflows.\n      ",
-    "es": "Esta Política de privacidad explica cómo INOSX, Inc. procesa datos personales limitados al proporcionar INOSX AgentOS, automatización con IA, servicios de software a medida y flujos de publicación en LinkedIn aprobados."
+    "es": "Esta Política de privacidad explica cómo INOSX, Inc. procesa datos personales limitados al proporcionar INOSX AgentOS, automatización con IA, servicios de software a medida y flujos de publicación en LinkedIn aprobados.",
+    "pt": "Esta Política de Privacidade explica como a INOSX, Inc. trata dados pessoais ao oferecer o INOSX AgentOS, automação com IA, software sob medida e fluxos de publicação autorizados no LinkedIn."
   },
   "2": {
-    "en": "Last updated: September 3, 2026",
-    "es": "Última actualización: 3 de septiembre de 2026"
+    "pt": "Atualizada em 7 de dezembro de 2026.",
+    "en": "Last updated on December 7, 2026.",
+    "es": "Actualizada el 7 de diciembre de 2026."
   },
   "3": {
     "en": "Scope and Controller",
-    "es": "Alcance y responsable del tratamiento"
+    "es": "Alcance y responsable del tratamiento",
+    "pt": "Abrangência e controlador"
   },
   "4": {
-    "en": "INOSX, Inc. is responsible for the personal data described in this policy when it determines how and why that data is processed. This policy applies to INOSX websites, account services, the invitation-only AgentOS closed beta, and approved service workflows.",
-    "es": "INOSX, Inc. es responsable de los datos personales descritos en esta política cuando determina cómo y por qué se procesan. Esta política se aplica a los sitios web de INOSX, los servicios de cuentas, la beta cerrada de AgentOS disponible únicamente por invitación y los flujos de servicio aprobados."
+    "en": "INOSX, Inc. is responsible for the personal data described in this policy when it determines how and why that data is processed. This policy applies to INOSX websites, account services, AgentOS for Windows and authorized service workflows.",
+    "es": "INOSX, Inc. es responsable de los datos personales descritos en esta política cuando determina los fines y medios del tratamiento. Esta política se aplica a los sitios de INOSX, los servicios de cuenta, AgentOS para Windows y los flujos de servicio autorizados.",
+    "pt": "A INOSX, Inc. é responsável pelos dados pessoais descritos nesta política quando determina as finalidades e os meios do tratamento. Esta política se aplica aos sites da INOSX, aos serviços de conta, ao AgentOS distribuído para Windows e aos fluxos de serviço autorizados."
   },
   "5": {
     "en": "Data We Process",
-    "es": "Datos que procesamos"
+    "es": "Datos que procesamos",
+    "pt": "Dados que tratamos"
   },
   "6": {
     "en": "We process only data reasonably needed to provide, secure, support, and document the service. Depending on how you use INOSX services, this may include:",
-    "es": "Procesamos únicamente los datos razonablemente necesarios para prestar, proteger, respaldar y documentar el servicio. Según cómo utilice los servicios de INOSX, esto puede incluir:"
+    "es": "Procesamos únicamente los datos razonablemente necesarios para prestar, proteger, respaldar y documentar el servicio. Según cómo utilice los servicios de INOSX, esto puede incluir:",
+    "pt": "Tratamos os dados razoavelmente necessários para prestar, proteger, dar suporte e documentar o serviço. Dependendo do uso, isso pode incluir os seguintes dados."
   },
   "7": {
     "en": "Contact details you provide, such as name, work email, company, phone number, and message content.",
-    "es": "Datos de contacto que proporcione, como nombre, correo laboral, empresa, número de teléfono y contenido de los mensajes."
+    "es": "Datos de contacto que proporcione, como nombre, correo laboral, empresa, número de teléfono y contenido de los mensajes.",
+    "pt": "Dados de contato que você fornece, como nome, e-mail profissional, empresa, telefone e conteúdo da mensagem."
   },
   "8": {
     "en": "AgentOS account and security data, such as a password hash, email-verification status, session and recovery records, device-activation identifiers, and security or access audit events.",
-    "es": "Datos de cuenta y seguridad de AgentOS, como un hash de contraseña, estado de verificación del correo, registros de sesión y recuperación, identificadores de activación del dispositivo y eventos de auditoría de seguridad o acceso."
+    "es": "Datos de cuenta y seguridad de AgentOS, como un hash de contraseña, estado de verificación del correo, registros de sesión y recuperación, identificadores de activación del dispositivo y eventos de auditoría de seguridad o acceso.",
+    "pt": "Dados de conta e segurança do AgentOS, como hash da senha, verificação do e-mail, registros de sessão e recuperação, identificadores de ativação do dispositivo e eventos de auditoria de segurança ou acesso."
   },
   "9": {
-    "en": "Closed-beta invitation data, such as the account identifier, grant and expiration times, revocation status, and administrative reason and actor records. The invitation record does not need to duplicate your email address.",
-    "es": "Datos de invitación a la beta cerrada, como el identificador de cuenta, las fechas de concesión y vencimiento, el estado de revocación y los registros del motivo administrativo y de la persona responsable. El registro de invitación no necesita duplicar su dirección de correo."
+    "en": "For invitation-based access, the account identifier, grant and expiry dates, revocation status, and administrative reason and actor records. The invitation record need not duplicate your email address.",
+    "es": "Para el acceso por invitación, el identificador de cuenta, las fechas de concesión y vencimiento, el estado de revocación, el motivo administrativo y quién realizó la acción. El registro de invitación no necesita duplicar su correo electrónico.",
+    "pt": "Em acessos por convite, identificador da conta, datas de concessão e vencimento, situação de revogação, motivo administrativo e registro de quem realizou a ação. O registro do convite dispensa duplicar o e-mail."
   },
   "10": {
     "en": "LinkedIn account information made available through LinkedIn OAuth, such as your LinkedIn member identifier, name, profile information, organization or page identifiers, and permission status.",
-    "es": "Información de la cuenta de LinkedIn disponible mediante LinkedIn OAuth, como su identificador de miembro, nombre, información del perfil, identificadores de organización o página y estado de los permisos."
+    "es": "Información de la cuenta de LinkedIn disponible mediante LinkedIn OAuth, como su identificador de miembro, nombre, información del perfil, identificadores de organización o página y estado de los permisos.",
+    "pt": "Informações da conta do LinkedIn disponibilizadas por OAuth, como identificador de membro, nome, perfil, identificadores de organização ou página e permissões."
   },
   "11": {
     "en": "Content you create, approve, schedule, or ask INOSX to publish to LinkedIn.",
-    "es": "Contenido que cree, apruebe, programe o solicite a INOSX que publique en LinkedIn."
+    "es": "Contenido que cree, apruebe, programe o solicite a INOSX que publique en LinkedIn.",
+    "pt": "Conteúdo que você cria, aprova, agenda ou pede à INOSX que publique no LinkedIn."
   },
   "12": {
     "en": "Operational records such as approval status, publishing timestamps, basic service events, fraud-prevention signals, and troubleshooting logs.",
-    "es": "Registros operativos, como el estado de aprobación, las marcas de tiempo de publicación, eventos básicos del servicio, señales de prevención de fraude y registros de diagnóstico."
+    "es": "Registros operativos, como el estado de aprobación, las marcas de tiempo de publicación, eventos básicos del servicio, señales de prevención de fraude y registros de diagnóstico.",
+    "pt": "Registros operacionais, como situação das aprovações, horários de publicação, eventos do serviço, sinais de prevenção a fraudes e registros de diagnóstico."
   },
   "13": {
     "en": "We do not intentionally collect unnecessary personal data.",
-    "es": "No recopilamos intencionadamente datos personales innecesarios."
+    "es": "No recopilamos intencionadamente datos personales innecesarios.",
+    "pt": "Evitamos coletar dados pessoais desnecessários."
   },
   "14": {
-    "en": "What Stays Local in AgentOS",
-    "es": "Qué permanece local en AgentOS"
+    "en": "AgentOS history and data sent to AI providers",
+    "es": "Historial de AgentOS y datos enviados a los proveedores de IA",
+    "pt": "Histórico do AgentOS e dados enviados à IA"
   },
   "15": {
-    "en": "AgentOS is designed to keep conversation history, memory, and files in the user's local encrypted workspace. The Agent and Policy Catalog distributes signed configuration and policy bundles and is not intended to receive or store that local content.",
-    "es": "AgentOS está diseñado para mantener el historial de conversaciones, la memoria y los archivos en el espacio de trabajo local cifrado del usuario. El Catálogo de Agentes y Políticas distribuye paquetes firmados de configuración y políticas y no está destinado a recibir ni almacenar ese contenido local."
+    "en": "Storage depends on the feature. The AgentOS service stores conversation history associated with your account so you can return to it. Downloaded files may remain on your device.",
+    "es": "El almacenamiento depende de la función. El servicio AgentOS guarda el historial de conversaciones asociado a su cuenta para que pueda retomarlas. Los archivos descargados pueden permanecer en su dispositivo.",
+    "pt": "O armazenamento depende do recurso utilizado. O serviço do AgentOS armazena o histórico de conversas associado à conta para que você possa retomá-las. Arquivos baixados podem permanecer no dispositivo."
   },
   "16": {
-    "en": "When you ask an agent to respond, the prompt and any context you choose to include are sent from the application to the configured AI service for processing. In this closed beta, that path uses OpenRouter and a selected free model. The submitted content is then subject to the relevant provider's privacy practices. Do not include personal data you are not authorized to submit.",
-    "es": "Cuando solicita una respuesta a un agente, la instrucción y el contexto que decida incluir se envían desde la aplicación al servicio de IA configurado para su procesamiento. En esta beta cerrada, ese flujo utiliza OpenRouter y un modelo gratuito seleccionado. El contenido enviado queda sujeto a las prácticas de privacidad del proveedor correspondiente. No incluya datos personales que no esté autorizado a enviar."
+    "en": "To generate a response, AgentOS sends OpenRouter your message and the context used by the feature, which may include prior messages and excerpts from documents. OpenRouter forwards this data to the provider that runs the model.",
+    "es": "Para generar una respuesta, AgentOS envía a OpenRouter su mensaje y el contexto utilizado por la función, que puede incluir mensajes anteriores y fragmentos de documentos. OpenRouter transmite estos datos al proveedor que ejecuta el modelo.",
+    "pt": "Para gerar uma resposta, o AgentOS transmite à OpenRouter a sua mensagem e o contexto que a função utiliza, que pode incluir mensagens anteriores e trechos de documentos. A OpenRouter encaminha esses dados ao provedor que executa o modelo."
   },
   "17": {
     "en": "LinkedIn OAuth",
-    "es": "LinkedIn OAuth"
+    "es": "LinkedIn OAuth",
+    "pt": "Autorização do LinkedIn por OAuth"
   },
   "18": {
     "en": "When a workflow uses LinkedIn, we may ask you to connect your LinkedIn account through LinkedIn OAuth. OAuth lets you authorize INOSX to perform specific actions, such as publishing approved content, without sharing your LinkedIn password with INOSX.",
-    "es": "Cuando un flujo de trabajo utiliza LinkedIn, podemos solicitarle que conecte su cuenta mediante LinkedIn OAuth. OAuth le permite autorizar a INOSX a realizar acciones específicas, como publicar contenido aprobado, sin compartir su contraseña de LinkedIn con INOSX."
+    "es": "Cuando un flujo de trabajo utiliza LinkedIn, podemos solicitarle que conecte su cuenta mediante LinkedIn OAuth. OAuth le permite autorizar a INOSX a realizar acciones específicas, como publicar contenido aprobado, sin compartir su contraseña de LinkedIn con INOSX.",
+    "pt": "Quando um fluxo usa o LinkedIn, podemos pedir que você conecte sua conta por OAuth. Assim, você autoriza ações específicas, como publicar conteúdo aprovado, sem compartilhar sua senha do LinkedIn com a INOSX."
   },
   "19": {
     "en": "INOSX only uses LinkedIn access for the permissions you approve and for the workflow you requested. We do not publish to LinkedIn unless the content has been approved by you or by an authorized person in your organization.",
-    "es": "INOSX solo utiliza el acceso a LinkedIn para los permisos que apruebe y el flujo de trabajo solicitado. No publicamos en LinkedIn a menos que usted o una persona autorizada de su organización haya aprobado el contenido."
+    "es": "INOSX solo utiliza el acceso a LinkedIn para los permisos que apruebe y el flujo de trabajo solicitado. No publicamos en LinkedIn a menos que usted o una persona autorizada de su organización haya aprobado el contenido.",
+    "pt": "A INOSX usa apenas as permissões aprovadas para o fluxo solicitado. A publicação depende de aprovação sua ou de pessoa autorizada pela sua organização."
   },
   "20": {
     "en": "You can revoke LinkedIn access through your LinkedIn account settings at any time.",
-    "es": "Puede revocar el acceso a LinkedIn desde la configuración de su cuenta de LinkedIn en cualquier momento."
+    "es": "Puede revocar el acceso a LinkedIn desde la configuración de su cuenta de LinkedIn en cualquier momento.",
+    "pt": "Você pode revogar o acesso do LinkedIn nas configurações da sua conta do LinkedIn."
   },
   "21": {
     "en": "How We Use Data",
-    "es": "Cómo utilizamos los datos"
+    "es": "Cómo utilizamos los datos",
+    "pt": "Finalidades do tratamento"
   },
   "22": {
-    "en": "We use data to create and secure accounts; verify email; administer, expire, or revoke beta access; activate AgentOS on an authorized device; provide requested AI or publishing workflows; communicate with you; prevent abuse; troubleshoot incidents; and maintain required operational and audit records.",
-    "es": "Utilizamos los datos para crear y proteger cuentas; verificar el correo; administrar, hacer vencer o revocar el acceso a la beta; activar AgentOS en un dispositivo autorizado; proporcionar los flujos de IA o publicación solicitados; comunicarnos con usted; prevenir abusos; diagnosticar incidentes; y mantener los registros operativos y de auditoría necesarios."
+    "en": "We use data to create and secure accounts, verify email, manage access and invitations, activate AgentOS on authorized devices, provide requested AI or publishing workflows, communicate with you, prevent abuse, investigate incidents and maintain required operational and audit records.",
+    "es": "Utilizamos los datos para crear y proteger cuentas, verificar el correo, gestionar accesos e invitaciones, activar AgentOS en dispositivos autorizados, prestar los servicios de IA o publicación solicitados, comunicarnos con usted, prevenir abusos, investigar incidentes y mantener los registros operativos y de auditoría necesarios.",
+    "pt": "Usamos os dados para criar e proteger contas, verificar e-mails, gerir acessos e convites, ativar o AgentOS em dispositivos autorizados, executar fluxos de IA ou publicação, comunicar avisos, prevenir abusos, investigar incidentes e manter os registros operacionais e de auditoria necessários."
   },
   "23": {
     "en": "Depending on the context, processing is based on performing our agreement with you, our legitimate interests in providing and securing the service, compliance with legal obligations, or consent where law requires it.",
-    "es": "Según el contexto, el tratamiento se basa en la ejecución de nuestro acuerdo con usted, nuestros intereses legítimos de prestar y proteger el servicio, el cumplimiento de obligaciones legales o el consentimiento cuando la ley lo requiera."
+    "es": "Según el contexto, el tratamiento se basa en la ejecución de nuestro acuerdo con usted, nuestros intereses legítimos de prestar y proteger el servicio, el cumplimiento de obligaciones legales o el consentimiento cuando la ley lo requiera.",
+    "pt": "Conforme o contexto, o tratamento se fundamenta na execução do contrato, nos interesses legítimos de prestar e proteger o serviço, no cumprimento de obrigações legais ou no consentimento quando exigido por lei."
   },
   "24": {
     "en": "We do not sell user data.",
-    "es": "No vendemos datos de los usuarios."
+    "es": "No vendemos datos de los usuarios.",
+    "pt": "A INOSX não vende dados de usuários."
   },
   "25": {
     "en": "Service Providers and Sharing",
-    "es": "Proveedores de servicios y divulgación"
+    "es": "Proveedores de servicios y divulgación",
+    "pt": "Prestadores de serviço e compartilhamento"
   },
   "26": {
-    "en": "We disclose data only as needed to operate the service, comply with law, protect rights and systems, or complete a transaction you request. Providers used for the AgentOS closed beta include Vercel for account-service hosting, Neon for account and access-control records, Resend for transactional account email, and OpenRouter and the selected model provider for AI requests.",
-    "es": "Divulgamos datos únicamente cuando es necesario para operar el servicio, cumplir la ley, proteger derechos y sistemas o completar una transacción que solicite. Los proveedores utilizados para la beta cerrada de AgentOS incluyen Vercel para alojar el servicio de cuentas, Neon para los registros de cuentas y control de acceso, Resend para correos transaccionales de cuentas y OpenRouter y el proveedor del modelo seleccionado para las solicitudes de IA."
+    "en": "We share data as necessary to operate the service, comply with the law, protect rights and systems or complete a transaction you request. AgentOS providers include Vercel for hosting, Neon for account, access and service records, Resend for transactional email and, on the AI route described above, OpenRouter and the selected model provider.",
+    "es": "Compartimos datos cuando es necesario para operar el servicio, cumplir la ley, proteger derechos y sistemas o completar una transacción solicitada. Los proveedores de AgentOS incluyen Vercel para alojamiento, Neon para registros de cuenta, acceso y servicio, Resend para correo transaccional y, en la ruta de IA descrita anteriormente, OpenRouter y el proveedor del modelo seleccionado.",
+    "pt": "Compartilhamos dados conforme necessário para operar o serviço, cumprir obrigações legais, proteger direitos e sistemas ou concluir uma transação solicitada. Entre os prestadores do AgentOS estão Vercel para hospedagem, Neon para registros de conta, acesso e dados do serviço, Resend para e-mails transacionais e, na rota de IA descrita acima, a OpenRouter e o provedor do modelo."
   },
   "27": {
     "en": "These providers process data under their own terms and data-protection commitments. We do not share your local AgentOS archive with them as part of catalog distribution. We may also disclose information if required by law or in connection with a corporate transaction, subject to applicable safeguards.",
-    "es": "Estos proveedores procesan datos conforme a sus propios términos y compromisos de protección de datos. No compartimos con ellos su archivo local de AgentOS como parte de la distribución del catálogo. También podemos divulgar información cuando la ley lo exija o en relación con una operación societaria, con las salvaguardas aplicables."
+    "es": "Estos proveedores procesan datos conforme a sus propios términos y compromisos de protección de datos. No compartimos con ellos su archivo local de AgentOS como parte de la distribución del catálogo. También podemos divulgar información cuando la ley lo exija o en relación con una operación societaria, con las salvaguardas aplicables.",
+    "pt": "Esses prestadores tratam dados segundo seus termos e compromissos de proteção. A distribuição do catálogo não envolve o envio do arquivo local do AgentOS aos prestadores. Podemos ainda compartilhar dados por exigência legal ou em operação societária, observadas as salvaguardas aplicáveis."
   },
   "28": {
     "en": "Retention",
-    "es": "Conservación"
+    "es": "Conservación",
+    "pt": "Conservação dos dados"
   },
   "29": {
-    "en": "We keep account, invitation, security, and workflow data only for as long as reasonably needed to provide the service, preserve security and audit history, resolve disputes, respond to requests, or comply with law. An expired or revoked beta invitation may remain in the audit history even though it no longer grants access.",
-    "es": "Conservamos los datos de cuentas, invitaciones, seguridad y flujos de trabajo únicamente durante el tiempo razonablemente necesario para prestar el servicio, preservar el historial de seguridad y auditoría, resolver controversias, responder solicitudes o cumplir la ley. Una invitación a la beta vencida o revocada puede permanecer en el historial de auditoría aunque ya no conceda acceso."
+    "en": "We keep account, invitation, security and workflow data only for as long as reasonably needed to provide the service, maintain security and audit history, resolve disputes, respond to requests or comply with law. An expired or revoked invitation may remain in the audit history.",
+    "es": "Conservamos los datos de cuenta, invitación, seguridad y flujos de trabajo durante el tiempo razonablemente necesario para prestar el servicio, mantener la seguridad y el historial de auditoría, resolver disputas, responder a solicitudes o cumplir la ley. Una invitación caducada o revocada puede permanecer en el historial de auditoría.",
+    "pt": "Conservamos dados de conta, convites, segurança e fluxos de trabalho pelo tempo razoavelmente necessário à prestação do serviço, à segurança e à auditoria, à resolução de disputas, ao atendimento de solicitações ou ao cumprimento de obrigações legais. Convites vencidos ou revogados podem permanecer no histórico de auditoria."
   },
   "30": {
     "en": "When data is no longer needed, we delete or de-identify it where practical. Local AgentOS data remains under the user's control and is not removed by an INOSX account deletion unless it has separately been submitted to INOSX. LinkedIn OAuth access may also be revoked directly through LinkedIn.",
-    "es": "Cuando los datos dejan de ser necesarios, los eliminamos o desidentificamos cuando resulta viable. Los datos locales de AgentOS permanecen bajo el control del usuario y no se eliminan al borrar una cuenta de INOSX, salvo que se hayan enviado por separado a INOSX. El acceso OAuth de LinkedIn también puede revocarse directamente en LinkedIn."
+    "es": "Cuando los datos dejan de ser necesarios, los eliminamos o desidentificamos cuando resulta viable. Los datos locales de AgentOS permanecen bajo el control del usuario y no se eliminan al borrar una cuenta de INOSX, salvo que se hayan enviado por separado a INOSX. El acceso OAuth de LinkedIn también puede revocarse directamente en LinkedIn.",
+    "pt": "Quando os dados deixam de ser necessários, nós os eliminamos ou os desidentificamos quando viável. Os dados locais permanecem sob controle do usuário. Excluir a conta da INOSX não apaga os arquivos do dispositivo. O acesso por OAuth pode ser revogado diretamente no LinkedIn."
   },
   "31": {
     "en": "Security and International Processing",
-    "es": "Seguridad y procesamiento internacional"
+    "es": "Seguridad y procesamiento internacional",
+    "pt": "Segurança e tratamento internacional"
   },
   "32": {
     "en": "We use technical and organizational safeguards appropriate to the service, including encrypted transport, access controls, email verification, scoped credentials, audit records, and integrity verification for AgentOS packages and catalog bundles. No method of storage or transmission is completely secure.",
-    "es": "Utilizamos salvaguardas técnicas y organizativas adecuadas al servicio, como transporte cifrado, controles de acceso, verificación de correo, credenciales de alcance limitado, registros de auditoría y verificación de integridad de los paquetes de AgentOS y del catálogo. Ningún método de almacenamiento o transmisión es completamente seguro."
+    "es": "Utilizamos salvaguardas técnicas y organizativas adecuadas al servicio, como transporte cifrado, controles de acceso, verificación de correo, credenciales de alcance limitado, registros de auditoría y verificación de integridad de los paquetes de AgentOS y del catálogo. Ningún método de almacenamiento o transmisión es completamente seguro.",
+    "pt": "Usamos medidas técnicas e organizacionais adequadas ao serviço, como criptografia no transporte, controles de acesso, verificação de e-mail, credenciais com permissões limitadas, registros de auditoria e verificação de integridade dos pacotes e catálogos do AgentOS. Armazenamento e transmissão envolvem riscos."
   },
   "33": {
     "en": "INOSX and its providers may process data in different countries. Where required, we use contractual or other lawful safeguards for international transfers.",
-    "es": "INOSX y sus proveedores pueden procesar datos en distintos países. Cuando es necesario, utilizamos salvaguardas contractuales u otras medidas legales para las transferencias internacionales."
+    "es": "INOSX y sus proveedores pueden procesar datos en distintos países. Cuando es necesario, utilizamos salvaguardas contractuales u otras medidas legales para las transferencias internacionales.",
+    "pt": "A INOSX e seus prestadores podem tratar dados em diferentes países. Quando exigido, adotamos salvaguardas contratuais ou outros mecanismos legais aplicáveis às transferências internacionais."
   },
   "34": {
     "en": "Your Privacy Choices and Rights",
-    "es": "Sus opciones y derechos de privacidad"
+    "es": "Sus opciones y derechos de privacidad",
+    "pt": "Suas escolhas e seus direitos"
   },
   "35": {
     "en": "Depending on where you live, including under Brazil's LGPD, you may have rights to confirmation of processing, access, correction, portability, deletion or anonymization, information about sharing, objection, restriction, or withdrawal of consent. These rights may be subject to lawful exceptions.",
-    "es": "Según su lugar de residencia, incluso en virtud de la LGPD brasileña, puede tener derecho a la confirmación del tratamiento, acceso, rectificación, portabilidad, eliminación o anonimización, información sobre la divulgación, oposición, limitación o retirada del consentimiento. Estos derechos pueden estar sujetos a excepciones legales."
+    "es": "Según su lugar de residencia, incluso en virtud de la LGPD brasileña, puede tener derecho a la confirmación del tratamiento, acceso, rectificación, portabilidad, eliminación o anonimización, información sobre la divulgación, oposición, limitación o retirada del consentimiento. Estos derechos pueden estar sujetos a excepciones legales.",
+    "pt": "Conforme a legislação aplicável, inclusive a LGPD no Brasil, você pode ter direito à confirmação do tratamento, acesso, correção, portabilidade, eliminação ou anonimização, informações sobre compartilhamento, oposição, limitação do tratamento e revogação do consentimento. Aplicam-se as exceções legais."
   },
   "36": {
     "en": "To submit a request, email <a href=\"mailto:support@inosx.com\">support@inosx.com</a> with the subject line \"Privacy request\" and enough information for us to identify the relevant account or workflow. We may verify your identity before acting. We will review the request, take the action required by applicable law, and confirm the outcome.",
-    "es": "Para presentar una solicitud, escriba a <a href=\"mailto:support@inosx.com\">support@inosx.com</a> con el asunto \"Solicitud de privacidad\" e información suficiente para identificar la cuenta o el flujo de trabajo correspondiente. Podemos verificar su identidad antes de actuar. Revisaremos la solicitud, tomaremos las medidas exigidas por la legislación aplicable y confirmaremos el resultado."
+    "es": "Para presentar una solicitud, escriba a <a href=\"mailto:support@inosx.com\">support@inosx.com</a> con el asunto \"Solicitud de privacidad\" e información suficiente para identificar la cuenta o el flujo de trabajo correspondiente. Podemos verificar su identidad antes de actuar. Revisaremos la solicitud, tomaremos las medidas exigidas por la legislación aplicable y confirmaremos el resultado.",
+    "pt": "Para fazer uma solicitação, escreva para <a href=\"mailto:support@inosx.com\">support@inosx.com</a> com o assunto “Solicitação de privacidade” e informações suficientes para identificarmos a conta ou o fluxo. Podemos verificar sua identidade. Analisaremos o pedido, adotaremos as medidas exigidas pela legislação e informaremos o resultado."
   },
   "37": {
     "en": "Children and Changes",
-    "es": "Menores y cambios"
+    "es": "Menores y cambios",
+    "pt": "Menores de idade e alterações"
   },
   "38": {
-    "en": "INOSX services are intended for adults and organizations and are not directed to children under 18. We do not knowingly collect children's personal data through the AgentOS closed beta.",
-    "es": "Los servicios de INOSX están destinados a adultos y organizaciones y no se dirigen a menores de 18 años. No recopilamos deliberadamente datos personales de menores mediante la beta cerrada de AgentOS."
+    "en": "INOSX services are intended for adults and organizations and are not directed to children under 18. We do not knowingly collect children’s personal data through AgentOS.",
+    "es": "Los servicios de INOSX están destinados a adultos y organizaciones, y no se dirigen a menores de 18 años. No recopilamos deliberadamente datos personales de niños a través de AgentOS.",
+    "pt": "Os serviços da INOSX destinam-se a adultos e organizações. A INOSX não coleta intencionalmente dados pessoais de crianças pelo AgentOS."
   },
   "39": {
     "en": "We may update this policy as services or legal requirements change. We will post the revised date and provide additional notice when required.",
-    "es": "Podemos actualizar esta política cuando cambien los servicios o los requisitos legales. Publicaremos la fecha revisada y proporcionaremos avisos adicionales cuando sea necesario."
+    "es": "Podemos actualizar esta política cuando cambien los servicios o los requisitos legales. Publicaremos la fecha revisada y proporcionaremos avisos adicionales cuando sea necesario.",
+    "pt": "Podemos atualizar esta política quando os serviços ou as exigências legais mudarem. Publicaremos a data da revisão e enviaremos aviso adicional quando exigido."
   },
   "40": {
     "en": "Contact",
-    "es": "Contacto"
+    "es": "Contacto",
+    "pt": "Contato"
   },
   "41": {
     "en": "For privacy questions, access requests, or deletion requests, contact:",
-    "es": "Para consultas de privacidad, solicitudes de acceso o solicitudes de eliminación, contacte con:"
+    "es": "Para consultas de privacidad, solicitudes de acceso o solicitudes de eliminación, contacte con:",
+    "pt": "Para dúvidas sobre privacidade ou pedidos de acesso ou eliminação, entre em contato com:"
   },
   "42": {
     "en": "<strong>INOSX, Inc.</strong><br/>\n<a href=\"mailto:support@inosx.com\">support@inosx.com</a>",
-    "es": "<strong>INOSX, Inc.</strong><br><a href=\"mailto:support@inosx.com\">support@inosx.com</a>"
+    "es": "<strong>INOSX, Inc.</strong><br><a href=\"mailto:support@inosx.com\">support@inosx.com</a>",
+    "pt": "<strong>INOSX, Inc.</strong><br/>\n<a href=\"mailto:support@inosx.com\">support@inosx.com</a>"
+  },
+  "43": {
+    "pt": "Conversas pela rota gratuita de IA",
+    "en": "Conversations through the free AI route",
+    "es": "Conversaciones a través de la ruta gratuita de IA"
+  },
+  "44": {
+    "pt": "A OpenRouter registra metadados operacionais, como a quantidade de tokens e o tempo de resposta. O registro privado do conteúdo para depuração e o uso do conteúdo pela própria OpenRouter para melhorar seus serviços dependem de configurações separadas. Sua política também prevê hipóteses de conservação para prevenção de abuso, análise de possível material de abuso sexual infantil e cumprimento de obrigações legais.",
+    "en": "OpenRouter records operational metadata such as token counts and response times. Private content logging for debugging and OpenRouter’s own use of content to improve its services depend on separate settings. Its policy also describes circumstances in which content may be retained to prevent abuse, review suspected child sexual abuse material or meet legal obligations.",
+    "es": "OpenRouter registra metadatos operativos, como la cantidad de tokens y el tiempo de respuesta. El registro privado de contenido para depuración y el uso del contenido por la propia OpenRouter para mejorar sus servicios dependen de configuraciones distintas. Su política también contempla supuestos de conservación para prevenir abusos, revisar posible material de abuso sexual infantil y cumplir obligaciones legales."
+  },
+  "45": {
+    "pt": "Na rota openrouter/free, o provedor que executa o modelo pode variar entre solicitações. Conforme as configurações de privacidade aplicáveis e a política do provedor selecionado, ele pode reter mensagens, contexto e respostas e utilizá-los para treinar modelos. O prazo de retenção varia por provedor. A INOSX não garante retenção zero nessa rota.",
+    "en": "On the openrouter/free route, the provider running the model can change between requests. Depending on the applicable privacy settings and the selected provider’s policy, that provider may retain messages, context and responses and use them to train models. Retention periods vary by provider. INOSX does not guarantee zero retention on this route.",
+    "es": "En la ruta openrouter/free, el proveedor que ejecuta el modelo puede variar entre solicitudes. Según la configuración de privacidad aplicable y la política del proveedor seleccionado, este puede conservar mensajes, contexto y respuestas y utilizarlos para entrenar modelos. El plazo de conservación varía según el proveedor. INOSX no garantiza la retención cero en esta ruta."
+  },
+  "46": {
+    "pt": "Ao tratar dados de clientes, a organização deve limitar o envio ao necessário e identificar a base legal do tratamento e, se houver transferência internacional, o mecanismo que a autoriza. Se houver obrigação de retenção zero, sigilo incompatível com esse tratamento ou proibição de treinamento, use nessa rota apenas dados fictícios ou efetivamente anonimizados. A publicação deste aviso não constitui consentimento dos titulares nem substitui as salvaguardas exigidas pela LGPD.",
+    "en": "When handling customer data, the organization must limit what it sends to what is necessary and identify the lawful basis for processing and, where data crosses borders, the legal mechanism for the transfer. Where zero retention is required, confidentiality obligations conflict with this processing, or training is prohibited, use only synthetic or effectively anonymized data on this route. Publishing this notice does not constitute data subjects’ consent or replace safeguards required by Brazil’s LGPD.",
+    "es": "Al tratar datos de clientes, la organización debe limitar el envío a lo necesario e identificar la base jurídica del tratamiento y, si hay una transferencia internacional, el mecanismo que la autoriza. Si se exige retención cero, existe un deber de confidencialidad incompatible con el tratamiento o se prohíbe el entrenamiento, utilice en esta ruta solo datos ficticios o efectivamente anonimizados. La publicación de este aviso no constituye el consentimiento de los titulares ni sustituye las garantías exigidas por la LGPD brasileña."
+  },
+  "47": {
+    "pt": "Consulte as <a href=\"https://openrouter.ai/docs/guides/privacy/data-collection\">práticas de tratamento da OpenRouter</a> e as <a href=\"https://openrouter.ai/providers\">políticas de retenção e treinamento por provedor</a>.",
+    "en": "See <a href=\"https://openrouter.ai/docs/guides/privacy/data-collection\">OpenRouter’s data practices</a> and <a href=\"https://openrouter.ai/providers\">each provider’s retention and training policies</a>.",
+    "es": "Consulte las <a href=\"https://openrouter.ai/docs/guides/privacy/data-collection\">prácticas de tratamiento de OpenRouter</a> y las <a href=\"https://openrouter.ai/providers\">políticas de conservación y entrenamiento de cada proveedor</a>."
   }
 }
